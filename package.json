@@ -1,5 +1,5 @@
 {
-  "name": "@lazydino/ccxt-mcp",
+  "name": "@iflow-mcp/ccxt-mcp",
   "version": "0.4.1",
   "description": "CCXT integration for Model Context Protocol",
   "type": "module",
